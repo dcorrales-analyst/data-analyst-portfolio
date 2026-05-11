@@ -1,0 +1,201 @@
+customer_id,email,full_name,city,country,segment,signup_date,rfm_segment
+1,paula.ruiz@mail.com,Paula Ruiz,Barcelona,ES,B2C,2024-10-01,Champions
+2,carlos.romano@mail.com,Carlos Romano,Bilbao,ES,B2C,2024-02-14,New
+3,javier.lopez@mail.com,Javier López,Milano,IT,B2C,2024-01-31,Cannot Lose
+4,javier.ruiz@mail.com,Javier Ruiz,Milano,IT,B2C,2024-07-22,Champions
+5,luca.fernandez@mail.com,Luca Fernández,Madrid,ES,B2C,2024-03-14,Hibernating
+6,david.colombo@mail.com,David Colombo,Bilbao,ES,B2C,2024-04-02,Champions
+7,lucia.serrano@mail.com,Lucía Serrano,Bologna,IT,B2C,2024-12-30,Champions
+8,lucia.ferrari@mail.com,Lucía Ferrari,Milano,IT,B2C,2024-08-06,Cannot Lose
+9,chiara.bianchi@mail.com,Chiara Bianchi,Sevilla,ES,B2C,2024-05-07,Cannot Lose
+10,javier.lopez@mail.com,Javier López,Málaga,ES,B2C,2024-09-25,New
+11,giulia.torres@mail.com,Giulia Torres,Málaga,ES,B2C,2024-02-07,Champions
+12,pedro.jimenez@mail.com,Pedro Jiménez,Napoli,IT,B2C,2024-09-07,New
+13,marta.colombo@mail.com,Marta Colombo,Málaga,ES,B2C,2025-03-24,Cannot Lose
+14,mario.ferrari@mail.com,Mario Ferrari,Valencia,ES,B2C,2024-08-21,Champions
+15,marco.lopez@mail.com,Marco López,Valencia,ES,B2B,2024-12-25,At Risk
+16,giulia.torres@mail.com,Giulia Torres,Firenze,IT,B2C,2025-03-30,Needs Attention
+17,giulia.serrano@mail.com,Giulia Serrano,Madrid,ES,B2C,2024-02-29,New
+18,david.fernandez@mail.com,David Fernández,Barcelona,ES,B2C,2024-07-22,New
+19,pedro.bianchi@mail.com,Pedro Bianchi,Milano,IT,B2C,2024-05-22,Loyal
+20,elena.rossi@mail.com,Elena Rossi,Bologna,IT,B2C,2024-12-15,New
+21,marta.sanchez@mail.com,Marta Sánchez,Barcelona,ES,B2C,2024-12-03,Loyal
+22,chiara.sanchez@mail.com,Chiara Sánchez,Sevilla,ES,B2C,2024-01-03,Loyal
+23,mario.jimenez@mail.com,Mario Jiménez,Bologna,IT,B2C,2024-12-19,Cannot Lose
+24,carlos.bianchi@mail.com,Carlos Bianchi,Bologna,IT,B2C,2025-02-03,Cannot Lose
+25,paula.romero@mail.com,Paula Romero,Napoli,IT,B2C,2024-09-03,Needs Attention
+26,lucia.lopez@mail.com,Lucía López,Milano,IT,B2C,2024-08-13,Loyal
+27,carlos.martinez@mail.com,Carlos Martínez,Valencia,ES,B2B,2024-03-18,Hibernating
+28,laura.lopez@mail.com,Laura López,Valencia,ES,B2C,2024-11-10,New
+29,elena.serrano@mail.com,Elena Serrano,Málaga,ES,B2C,2024-08-30,Champions
+30,marco.bianchi@mail.com,Marco Bianchi,Zaragoza,ES,B2C,2024-06-08,Champions
+31,sofia.alvarez@mail.com,Sofía Álvarez,Madrid,ES,B2C,2024-12-20,Loyal
+32,lucia.romano@mail.com,Lucía Romano,Milano,IT,B2C,2024-12-19,Hibernating
+33,francesca.torres@mail.com,Francesca Torres,Zaragoza,ES,B2C,2025-03-18,Champions
+34,mario.sanchez@mail.com,Mario Sánchez,Bilbao,ES,B2C,2024-04-24,Hibernating
+35,sofia.moreno@mail.com,Sofía Moreno,Bologna,IT,B2C,2025-02-07,Cannot Lose
+36,javier.romero@mail.com,Javier Romero,Zaragoza,ES,B2C,2024-04-26,Loyal
+37,mario.gomez@mail.com,Mario Gómez,Napoli,IT,B2C,2025-02-08,At Risk
+38,lucia.serrano@mail.com,Lucía Serrano,Torino,IT,B2C,2025-04-24,Needs Attention
+39,marta.moreno@mail.com,Marta Moreno,Valencia,ES,B2C,2024-08-28,Loyal
+40,marco.gomez@mail.com,Marco Gómez,Barcelona,ES,B2C,2024-11-30,At Risk
+41,jose.romero@mail.com,José Romero,Zaragoza,ES,B2C,2025-01-19,Loyal
+42,alessandro.jimenez@mail.com,Alessandro Jiménez,Roma,IT,B2C,2025-04-29,Needs Attention
+43,paula.lopez@mail.com,Paula López,Napoli,IT,B2C,2024-03-28,Loyal
+44,chiara.bianchi@mail.com,Chiara Bianchi,Barcelona,ES,B2C,2024-03-15,Hibernating
+45,mario.fernandez@mail.com,Mario Fernández,Napoli,IT,B2C,2024-03-08,Champions
+46,jose.romano@mail.com,José Romano,Zaragoza,ES,B2C,2024-03-12,New
+47,lucia.gomez@mail.com,Lucía Gómez,Zaragoza,ES,B2C,2024-05-29,Hibernating
+48,chiara.jimenez@mail.com,Chiara Jiménez,Zaragoza,ES,B2C,2024-08-02,Cannot Lose
+49,mario.bianchi@mail.com,Mario Bianchi,Madrid,ES,B2C,2025-02-21,Hibernating
+50,ana.colombo@mail.com,Ana Colombo,Bologna,IT,B2C,2024-09-18,Champions
+51,laura.fernandez@mail.com,Laura Fernández,Roma,IT,B2C,2024-08-30,Hibernating
+52,carlos.jimenez@mail.com,Carlos Jiménez,Bilbao,ES,B2C,2024-09-28,Hibernating
+53,luca.ruiz@mail.com,Luca Ruiz,Milano,IT,B2C,2024-05-21,Champions
+54,giulia.colombo@mail.com,Giulia Colombo,Bilbao,ES,B2B,2025-04-02,Champions
+55,francesca.romano@mail.com,Francesca Romano,Torino,IT,B2C,2024-05-21,New
+56,marco.romano@mail.com,Marco Romano,Bologna,IT,B2C,2024-12-23,Hibernating
+57,lucia.bianchi@mail.com,Lucía Bianchi,Bilbao,ES,B2C,2024-03-03,New
+58,marta.moreno@mail.com,Marta Moreno,Torino,IT,B2C,2024-04-18,Needs Attention
+59,jose.fernandez@mail.com,José Fernández,Zaragoza,ES,B2C,2024-11-25,Needs Attention
+60,elena.fernandez@mail.com,Elena Fernández,Barcelona,ES,B2C,2024-04-22,Needs Attention
+61,marco.sanchez@mail.com,Marco Sánchez,Sevilla,ES,B2C,2025-03-02,Loyal
+62,alessandro.romano@mail.com,Alessandro Romano,Málaga,ES,B2C,2024-08-03,Loyal
+63,marta.serrano@mail.com,Marta Serrano,Valencia,ES,B2B,2024-10-10,New
+64,laura.romero@mail.com,Laura Romero,Firenze,IT,B2C,2024-11-15,At Risk
+65,jose.moreno@mail.com,José Moreno,Milano,IT,B2C,2024-02-23,Champions
+66,carlos.sanchez@mail.com,Carlos Sánchez,Valencia,ES,B2C,2024-03-07,Cannot Lose
+67,elena.romero@mail.com,Elena Romero,Firenze,IT,B2C,2025-04-15,Hibernating
+68,sofia.lopez@mail.com,Sofía López,Napoli,IT,B2C,2025-02-13,Needs Attention
+69,marta.alvarez@mail.com,Marta Álvarez,Sevilla,ES,B2C,2024-11-20,Champions
+70,javier.lopez@mail.com,Javier López,Madrid,ES,B2C,2024-03-03,New
+71,luca.rossi@mail.com,Luca Rossi,Valencia,ES,B2C,2024-05-17,Hibernating
+72,francesca.moreno@mail.com,Francesca Moreno,Madrid,ES,B2C,2025-05-11,Loyal
+73,pedro.diaz@mail.com,Pedro Díaz,Madrid,ES,B2C,2024-11-17,At Risk
+74,david.bianchi@mail.com,David Bianchi,Roma,IT,B2C,2024-04-01,At Risk
+75,laura.alvarez@mail.com,Laura Álvarez,Zaragoza,ES,B2B,2024-01-10,Needs Attention
+76,lucia.romano@mail.com,Lucía Romano,Bologna,IT,B2C,2025-04-23,New
+77,alessandro.ferrari@mail.com,Alessandro Ferrari,Málaga,ES,B2C,2025-03-31,New
+78,lucia.moreno@mail.com,Lucía Moreno,Torino,IT,B2C,2025-03-02,Needs Attention
+79,mario.ruiz@mail.com,Mario Ruiz,Sevilla,ES,B2C,2024-01-08,Champions
+80,pedro.ruiz@mail.com,Pedro Ruiz,Sevilla,ES,B2C,2025-03-06,New
+81,david.moreno@mail.com,David Moreno,Firenze,IT,B2C,2024-01-24,New
+82,elena.bianchi@mail.com,Elena Bianchi,Barcelona,ES,B2B,2024-07-05,At Risk
+83,javier.ruiz@mail.com,Javier Ruiz,Torino,IT,B2C,2024-06-07,Loyal
+84,laura.jimenez@mail.com,Laura Jiménez,Barcelona,ES,B2C,2024-08-31,At Risk
+85,lucia.moreno@mail.com,Lucía Moreno,Firenze,IT,B2C,2024-01-03,Champions
+86,marta.fernandez@mail.com,Marta Fernández,Zaragoza,ES,B2C,2024-01-22,New
+87,david.moreno@mail.com,David Moreno,Valencia,ES,B2C,2025-05-05,Hibernating
+88,paula.jimenez@mail.com,Paula Jiménez,Málaga,ES,B2C,2024-09-10,Loyal
+89,ana.ruiz@mail.com,Ana Ruiz,Málaga,ES,B2C,2025-01-01,Hibernating
+90,francesca.fernandez@mail.com,Francesca Fernández,Firenze,IT,B2C,2025-01-20,Hibernating
+91,chiara.moreno@mail.com,Chiara Moreno,Milano,IT,B2C,2024-01-22,Loyal
+92,paula.bianchi@mail.com,Paula Bianchi,Madrid,ES,B2C,2024-11-17,Champions
+93,javier.ferrari@mail.com,Javier Ferrari,Firenze,IT,B2C,2024-08-21,Cannot Lose
+94,francesca.colombo@mail.com,Francesca Colombo,Málaga,ES,B2C,2024-09-26,Champions
+95,marta.alvarez@mail.com,Marta Álvarez,Torino,IT,B2C,2025-01-22,Loyal
+96,giulia.ferrari@mail.com,Giulia Ferrari,Málaga,ES,B2C,2024-02-09,New
+97,carlos.diaz@mail.com,Carlos Díaz,Zaragoza,ES,B2C,2024-03-16,At Risk
+98,david.fernandez@mail.com,David Fernández,Málaga,ES,B2B,2024-02-01,New
+99,jose.diaz@mail.com,José Díaz,Málaga,ES,B2C,2024-05-28,Needs Attention
+100,giulia.bianchi@mail.com,Giulia Bianchi,Torino,IT,B2C,2024-03-01,Hibernating
+101,marta.ferrari@mail.com,Marta Ferrari,Valencia,ES,B2B,2024-08-22,Champions
+102,elena.romero@mail.com,Elena Romero,Napoli,IT,B2C,2025-04-29,Loyal
+103,marta.fernandez@mail.com,Marta Fernández,Bilbao,ES,B2C,2024-05-14,At Risk
+104,francesca.alvarez@mail.com,Francesca Álvarez,Bilbao,ES,B2C,2024-12-26,At Risk
+105,marco.romero@mail.com,Marco Romero,Sevilla,ES,B2B,2024-01-02,New
+106,david.fernandez@mail.com,David Fernández,Napoli,IT,B2C,2024-07-11,At Risk
+107,sofia.gomez@mail.com,Sofía Gómez,Zaragoza,ES,B2C,2024-06-22,Cannot Lose
+108,lucia.gomez@mail.com,Lucía Gómez,Milano,IT,B2C,2024-05-28,At Risk
+109,paula.romero@mail.com,Paula Romero,Madrid,ES,B2C,2024-10-28,Champions
+110,elena.ruiz@mail.com,Elena Ruiz,Sevilla,ES,B2C,2024-01-27,Cannot Lose
+111,ana.moreno@mail.com,Ana Moreno,Málaga,ES,B2C,2024-08-11,Hibernating
+112,mario.rossi@mail.com,Mario Rossi,Barcelona,ES,B2C,2025-02-19,Cannot Lose
+113,luca.diaz@mail.com,Luca Díaz,Bologna,IT,B2C,2024-01-26,Needs Attention
+114,ana.torres@mail.com,Ana Torres,Napoli,IT,B2C,2025-04-11,Hibernating
+115,marco.rossi@mail.com,Marco Rossi,Barcelona,ES,B2C,2024-06-01,At Risk
+116,javier.torres@mail.com,Javier Torres,Sevilla,ES,B2C,2024-12-08,New
+117,pedro.lopez@mail.com,Pedro López,Barcelona,ES,B2C,2025-04-08,Cannot Lose
+118,javier.bianchi@mail.com,Javier Bianchi,Bologna,IT,B2C,2025-01-23,New
+119,luca.diaz@mail.com,Luca Díaz,Roma,IT,B2C,2024-03-30,At Risk
+120,sofia.moreno@mail.com,Sofía Moreno,Milano,IT,B2C,2025-02-18,Hibernating
+121,alessandro.romero@mail.com,Alessandro Romero,Madrid,ES,B2C,2024-09-25,Loyal
+122,sofia.ruiz@mail.com,Sofía Ruiz,Torino,IT,B2C,2024-10-21,At Risk
+123,francesca.romano@mail.com,Francesca Romano,Málaga,ES,B2C,2025-03-17,Cannot Lose
+124,elena.moreno@mail.com,Elena Moreno,Madrid,ES,B2C,2024-11-26,New
+125,laura.fernandez@mail.com,Laura Fernández,Torino,IT,B2B,2024-12-29,Cannot Lose
+126,marco.gomez@mail.com,Marco Gómez,Bologna,IT,B2C,2025-04-21,Cannot Lose
+127,giulia.moreno@mail.com,Giulia Moreno,Napoli,IT,B2C,2024-04-24,Loyal
+128,jose.bianchi@mail.com,José Bianchi,Bilbao,ES,B2C,2025-02-01,Champions
+129,ana.moreno@mail.com,Ana Moreno,Zaragoza,ES,B2C,2024-01-20,Needs Attention
+130,elena.romano@mail.com,Elena Romano,Barcelona,ES,B2C,2024-12-23,Cannot Lose
+131,marta.torres@mail.com,Marta Torres,Madrid,ES,B2C,2024-10-25,Loyal
+132,javier.gomez@mail.com,Javier Gómez,Torino,IT,B2B,2024-06-03,New
+133,javier.ferrari@mail.com,Javier Ferrari,Valencia,ES,B2C,2024-10-07,Loyal
+134,david.ruiz@mail.com,David Ruiz,Sevilla,ES,B2B,2024-09-12,Needs Attention
+135,elena.moreno@mail.com,Elena Moreno,Milano,IT,B2C,2025-04-18,At Risk
+136,carlos.jimenez@mail.com,Carlos Jiménez,Sevilla,ES,B2C,2024-07-04,Needs Attention
+137,laura.torres@mail.com,Laura Torres,Roma,IT,B2C,2024-09-15,Champions
+138,lucia.torres@mail.com,Lucía Torres,Sevilla,ES,B2C,2024-04-09,Loyal
+139,elena.torres@mail.com,Elena Torres,Roma,IT,B2C,2024-11-15,New
+140,javier.ferrari@mail.com,Javier Ferrari,Roma,IT,B2C,2024-12-06,Champions
+141,paula.ruiz@mail.com,Paula Ruiz,Roma,IT,B2C,2025-05-13,Hibernating
+142,carlos.ruiz@mail.com,Carlos Ruiz,Sevilla,ES,B2C,2024-08-18,Needs Attention
+143,jose.lopez@mail.com,José López,Málaga,ES,B2C,2024-06-17,Loyal
+144,francesca.bianchi@mail.com,Francesca Bianchi,Málaga,ES,B2B,2024-12-06,Needs Attention
+145,sofia.bianchi@mail.com,Sofía Bianchi,Torino,IT,B2C,2024-01-02,Champions
+146,mario.rossi@mail.com,Mario Rossi,Madrid,ES,B2C,2024-03-04,Hibernating
+147,mario.torres@mail.com,Mario Torres,Sevilla,ES,B2C,2024-08-09,Champions
+148,marco.diaz@mail.com,Marco Díaz,Málaga,ES,B2C,2025-04-15,New
+149,mario.ferrari@mail.com,Mario Ferrari,Valencia,ES,B2B,2024-07-29,Loyal
+150,paula.ruiz@mail.com,Paula Ruiz,Milano,IT,B2C,2025-02-15,Champions
+151,marta.jimenez@mail.com,Marta Jiménez,Barcelona,ES,B2C,2024-06-20,Hibernating
+152,sofia.alvarez@mail.com,Sofía Álvarez,Valencia,ES,B2C,2025-01-04,Cannot Lose
+153,marta.gomez@mail.com,Marta Gómez,Firenze,IT,B2C,2024-02-24,New
+154,elena.rossi@mail.com,Elena Rossi,Napoli,IT,B2C,2024-03-08,New
+155,david.fernandez@mail.com,David Fernández,Madrid,ES,B2C,2024-06-16,Cannot Lose
+156,mario.lopez@mail.com,Mario López,Sevilla,ES,B2C,2024-07-19,Cannot Lose
+157,alessandro.lopez@mail.com,Alessandro López,Barcelona,ES,B2C,2024-09-03,Hibernating
+158,pedro.rossi@mail.com,Pedro Rossi,Torino,IT,B2C,2024-02-06,At Risk
+159,lucia.martinez@mail.com,Lucía Martínez,Milano,IT,B2C,2024-12-29,New
+160,ana.rossi@mail.com,Ana Rossi,Barcelona,ES,B2C,2025-04-01,Needs Attention
+161,luca.martinez@mail.com,Luca Martínez,Málaga,ES,B2C,2024-05-30,At Risk
+162,elena.serrano@mail.com,Elena Serrano,Bilbao,ES,B2C,2024-05-13,Loyal
+163,pedro.moreno@mail.com,Pedro Moreno,Roma,IT,B2C,2024-05-24,Hibernating
+164,marta.romero@mail.com,Marta Romero,Valencia,ES,B2C,2024-05-05,Hibernating
+165,jose.bianchi@mail.com,José Bianchi,Roma,IT,B2C,2024-02-22,Champions
+166,giulia.serrano@mail.com,Giulia Serrano,Roma,IT,B2B,2024-05-30,Loyal
+167,lucia.diaz@mail.com,Lucía Díaz,Madrid,ES,B2C,2024-07-09,Hibernating
+168,elena.gomez@mail.com,Elena Gómez,Sevilla,ES,B2C,2024-11-01,Needs Attention
+169,lucia.ruiz@mail.com,Lucía Ruiz,Torino,IT,B2C,2024-03-13,Champions
+170,carlos.diaz@mail.com,Carlos Díaz,Valencia,ES,B2C,2025-02-23,At Risk
+171,mario.sanchez@mail.com,Mario Sánchez,Firenze,IT,B2C,2024-02-09,Loyal
+172,marco.colombo@mail.com,Marco Colombo,Zaragoza,ES,B2C,2024-07-27,Champions
+173,luca.fernandez@mail.com,Luca Fernández,Firenze,IT,B2C,2024-02-16,Needs Attention
+174,elena.rossi@mail.com,Elena Rossi,Sevilla,ES,B2C,2024-12-07,At Risk
+175,david.serrano@mail.com,David Serrano,Milano,IT,B2C,2024-01-10,Cannot Lose
+176,lucia.romero@mail.com,Lucía Romero,Málaga,ES,B2C,2024-04-14,Champions
+177,alessandro.martinez@mail.com,Alessandro Martínez,Roma,IT,B2C,2024-07-26,Hibernating
+178,pedro.fernandez@mail.com,Pedro Fernández,Sevilla,ES,B2B,2024-10-09,Loyal
+179,chiara.serrano@mail.com,Chiara Serrano,Milano,IT,B2C,2024-03-28,Loyal
+180,pedro.romano@mail.com,Pedro Romano,Valencia,ES,B2C,2024-02-04,Champions
+181,lucia.torres@mail.com,Lucía Torres,Napoli,IT,B2C,2025-04-27,Champions
+182,carlos.romero@mail.com,Carlos Romero,Torino,IT,B2C,2024-12-30,Hibernating
+183,javier.romero@mail.com,Javier Romero,Málaga,ES,B2C,2024-04-10,Cannot Lose
+184,chiara.diaz@mail.com,Chiara Díaz,Roma,IT,B2B,2025-04-25,Hibernating
+185,mario.martinez@mail.com,Mario Martínez,Sevilla,ES,B2C,2025-05-11,Needs Attention
+186,luca.ruiz@mail.com,Luca Ruiz,Madrid,ES,B2C,2024-06-14,Champions
+187,giulia.colombo@mail.com,Giulia Colombo,Bologna,IT,B2C,2025-02-02,At Risk
+188,chiara.moreno@mail.com,Chiara Moreno,Torino,IT,B2C,2024-12-03,At Risk
+189,giulia.sanchez@mail.com,Giulia Sánchez,Bologna,IT,B2B,2024-11-12,New
+190,giulia.bianchi@mail.com,Giulia Bianchi,Roma,IT,B2C,2025-02-18,New
+191,marta.fernandez@mail.com,Marta Fernández,Milano,IT,B2C,2024-07-06,Champions
+192,francesca.ruiz@mail.com,Francesca Ruiz,Bologna,IT,B2B,2024-03-07,Champions
+193,francesca.lopez@mail.com,Francesca López,Zaragoza,ES,B2B,2024-09-15,New
+194,marta.martinez@mail.com,Marta Martínez,Madrid,ES,B2C,2025-03-29,New
+195,pedro.moreno@mail.com,Pedro Moreno,Zaragoza,ES,B2B,2024-06-28,Hibernating
+196,sofia.alvarez@mail.com,Sofía Álvarez,Barcelona,ES,B2C,2024-08-21,Loyal
+197,marco.diaz@mail.com,Marco Díaz,Bilbao,ES,B2C,2024-11-11,Hibernating
+198,mario.ruiz@mail.com,Mario Ruiz,Valencia,ES,B2C,2024-07-25,Loyal
+199,sofia.romero@mail.com,Sofía Romero,Málaga,ES,B2C,2025-02-05,At Risk
+200,francesca.ruiz@mail.com,Francesca Ruiz,Zaragoza,ES,B2C,2024-07-03,Cannot Lose

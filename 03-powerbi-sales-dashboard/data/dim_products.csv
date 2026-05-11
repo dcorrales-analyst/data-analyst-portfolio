@@ -1,0 +1,41 @@
+product_id,product_name,category,brand,cost,price,margin
+1,Camiseta básica blanca,Camisetas,BasicLine,4.5,14.99,10.49
+2,Camiseta básica negra,Camisetas,BasicLine,4.5,14.99,10.49
+3,Camiseta gráfica,Camisetas,UrbanArt,7.2,24.99,17.79
+4,Camiseta oversize,Camisetas,StreetMood,6.5,22.99,16.49
+5,Polo piqué azul,Polos,ClassicWear,9.8,34.99,25.19
+6,Polo piqué blanco,Polos,ClassicWear,9.8,34.99,25.19
+7,Polo manga larga,Polos,ClassicWear,11.2,39.99,28.79
+8,Camisa lino,Camisas,CoastalCo,16.5,59.99,43.49
+9,Camisa blanca formal,Camisas,OfficeFit,14.2,49.99,35.79
+10,Camisa cuadros,Camisas,WeekendBrand,12.4,44.99,32.59
+11,Jersey lana,Jerseys,WoolHaus,22.0,79.99,57.99
+12,Jersey cashmere,Jerseys,PremiumCo,48.0,159.99,111.99
+13,Jersey cuello alto,Jerseys,WoolHaus,24.0,89.99,65.99
+14,Sudadera capucha,Sudaderas,StreetMood,13.5,44.99,31.49
+15,Sudadera oversize,Sudaderas,StreetMood,14.2,49.99,35.79
+16,Pantalón chino,Pantalones,ClassicWear,16.8,54.99,38.19
+17,Vaquero slim,Pantalones,DenimLab,18.5,64.99,46.49
+18,Vaquero mom-fit,Pantalones,DenimLab,18.5,64.99,46.49
+19,Pantalón vestir,Pantalones,OfficeFit,22.0,79.99,57.99
+20,Falda midi,Faldas,FemmeChic,14.2,49.99,35.79
+21,Falda vaquera,Faldas,DenimLab,12.8,44.99,32.19
+22,Vestido midi floral,Vestidos,FemmeChic,19.5,74.99,55.49
+23,Vestido cóctel,Vestidos,EveningCo,28.0,99.99,71.99
+24,Vestido largo,Vestidos,EveningCo,35.0,129.99,94.99
+25,Vestido casual,Vestidos,FemmeChic,16.0,59.99,43.99
+26,Cazadora vaquera,Abrigos,DenimLab,24.5,89.99,65.49
+27,Abrigo lana camel,Abrigos,WoolHaus,58.0,199.99,141.99
+28,Chaqueta cuero,Abrigos,EdgeStyle,72.0,249.99,177.99
+29,Trench beige,Abrigos,ClassicWear,48.0,169.99,121.99
+30,Plumas largo,Abrigos,WinterCo,68.0,229.99,161.99
+31,Zapatillas blancas,Calzado,StepLab,22.5,79.99,57.49
+32,Zapatillas running,Calzado,ActiveFit,28.0,99.99,71.99
+33,Botas piel,Calzado,CraftBoots,45.0,149.99,104.99
+34,Botines tacón,Calzado,FemmeChic,32.0,109.99,77.99
+35,Bolso bandolera,Accesorios,LeatherCraft,32.0,109.99,77.99
+36,Cinturón piel,Accesorios,LeatherCraft,9.5,34.99,25.49
+37,Bufanda lana,Accesorios,WoolHaus,8.0,29.99,21.99
+38,Gorra denim,Accesorios,DenimLab,5.5,19.99,14.49
+39,Gafas sol,Accesorios,SunStyle,12.0,49.99,37.99
+40,Mochila piel,Accesorios,LeatherCraft,38.0,129.99,91.99
