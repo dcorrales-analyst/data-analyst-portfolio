@@ -1,55 +1,42 @@
-# Daniel Corrales — Data Analyst Portfolio
+# Daniel Corrales · Data analytics portfolio
 
-> Proyectos de portfolio que demuestran mis habilidades en **SQL, Python, ETL, EDA y Business Intelligence**.
+**Power BI · SQL · Python** &nbsp; / &nbsp; Madrid, Spain &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/daniel-corrales-analyst/) · [Español](#en-español)
 
-Soy **Daniel Corrales**, Analista de Datos Junior con un Posgrado en Big Data y cursando un Máster en Data Science (IMMUNE Technology Institute). Combino una base estratégica en Publicidad y RRPP con un perfil técnico orientado a convertir datos en decisiones de negocio.
+I build Power BI reports for a banking client at ALTEN Spain. The question I come back to when two reports disagree is **which records were available when each figure was calculated?** These projects use synthetic data to explore that question, from source records to the dashboard.
 
-📍 Madrid, España · 📧 danieldavidcorrales@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/daniel-corrales-analyst)
+## What did we know on 30 September?
 
----
+A control reports zero incidents. Another has yet to report. Replacing the gap with zero would make a report with 75% coverage look complete. The [quarter-end case](https://github.com/dcorrales-analyst/data-analyst-portfolio/tree/main/04-quarter-end-reporting) shows how a late submission and a correction change the picture while keeping the original close reproducible.
 
-## Proyectos
+[![Q3 reporting with synthetic data. Coverage rises from 75% to 100% on 1 October. Control C remains above its limit.](./04-quarter-end-reporting/snapshots.svg)](https://github.com/dcorrales-analyst/data-analyst-portfolio/tree/main/04-quarter-end-reporting)
 
-### 1. [SQL Retail Analytics](./01-sql-retail-analytics/)
-Análisis end-to-end de un e-commerce ficticio (`TiendaModa`) con SQL avanzado: KPIs de negocio, segmentación de clientes con RFM, análisis de cohortes con window functions y validaciones de calidad del dato.
+[Read the two-page brief in English or Spanish](./04-quarter-end-reporting/quarter-end-report.pdf) · [Inspect the SQL](./04-quarter-end-reporting/quarter_end.sql) · [See the eight tests](./04-quarter-end-reporting/verify.py)
 
-**Stack:** PostgreSQL · CTEs · Window Functions · Joins complejos
-**Lo que demuestro:** modelado relacional, queries analíticas avanzadas, traducción de pregunta de negocio a SQL.
+## Explore the projects
 
-### 2. [Python ETL Pipeline + EDA](./02-python-etl-pipeline/)
-Pipeline completo de extracción, transformación y carga sobre datos de clientes con problemas reales (duplicados, formatos inconsistentes, valores nulos), seguido de un análisis exploratorio con visualizaciones.
+| Business question | What to look for | Go straight to the work |
+| --- | --- | --- |
+| [Can we reproduce a quarter-end report?](https://github.com/dcorrales-analyst/data-analyst-portfolio/tree/main/04-quarter-end-reporting) | SQLite separates observation dates from arrival dates. A left join keeps missing controls visible. | [Query](./04-quarter-end-reporting/quarter_end.sql) · [Tests](./04-quarter-end-reporting/verify.py) |
+| [Did sales grow at the expense of margin?](https://github.com/dcorrales-analyst/data-analyst-portfolio/tree/main/03-powerbi-sales-dashboard) | A Power BI design with a star schema, a dashboard mock-up and 12 DAX measures for sales, margin and customer activity. | [Mock-up](./03-powerbi-sales-dashboard/dashboard_mockup.png) · [Model](./03-powerbi-sales-dashboard/data_model.md) · [DAX](./03-powerbi-sales-dashboard/dax_measures.md) |
+| [Which customers come back?](https://github.com/dcorrales-analyst/data-analyst-portfolio/tree/main/01-sql-retail-analytics) | PostgreSQL groups customers by their first completed order. Compare retention by month and segment customers by recency, frequency and spend. | [Cohorts](./01-sql-retail-analytics/queries/03_cohort_retention.sql) · [RFM](./01-sql-retail-analytics/queries/02_segmentacion_rfm.sql) · [Checks](./01-sql-retail-analytics/queries/04_data_quality.sql) |
+| [Can we trust the customer file?](https://github.com/dcorrales-analyst/data-analyst-portfolio/tree/main/02-python-etl-pipeline) | A Python pipeline normalises email addresses, removes duplicates and parses inconsistent sign-up dates before exploratory analysis. | [ETL](./02-python-etl-pipeline/02_etl_pipeline.py) · [Analysis](./02-python-etl-pipeline/03_eda_analysis.py) |
 
-**Stack:** Python · Pandas · NumPy · Matplotlib · Seaborn
-**Lo que demuestro:** automatización de limpieza de datos, lógica de transformación, EDA visual.
+## Run the reporting case
 
-### 3. [Power BI Sales Dashboard](./03-powerbi-sales-dashboard/)
-Diseño de un dashboard ejecutivo de ventas: modelo de datos (star schema), 12 medidas DAX documentadas, mockup visual y datasets listos para importar a Power BI.
+From the repository root, run the following command with Python 3.8+ and SQLite 3.25+. The example runs in memory using the Python standard library.
 
-**Stack:** Power BI · DAX · Power Query · Modelado dimensional
-**Lo que demuestro:** modelado de datos para BI, KPIs accionables, dashboards orientados a la toma de decisiones.
+~~~sh
+python3 04-quarter-end-reporting/verify.py
+~~~
 
----
+The first report contains three of four expected values and one breach. After the late submission, coverage reaches 100% and the breach remains. One test rolls the cut-off back to 30 September and checks every selected revision.
 
-## Sobre estos proyectos
+## En español
 
-Todos los datasets son **sintéticos** y han sido generados específicamente para este portfolio. El objetivo es demostrar habilidad técnica sobre problemas realistas, no replicar trabajo confidencial de empresas previas.
+Trabajo en ALTEN Spain desarrollando informes de riesgo y liquidez en Power BI para el sector bancario. Cuando dos cifras no cuadran, reviso la fecha de corte y sigo cada dato hasta su origen.
 
-Cada proyecto incluye:
-- README con contexto de negocio y preguntas que responde.
-- Código limpio y comentado, listo para ejecutar.
-- Capturas o resultados visuales de los hallazgos.
+El [caso de cierre trimestral](https://github.com/dcorrales-analyst/data-analyst-portfolio/tree/main/04-quarter-end-reporting#cierre-trimestral) permite comprobar qué cambia al recibir un dato tarde. También puedes revisar [las medidas DAX de ventas](./03-powerbi-sales-dashboard/dax_measures.md), [la retención por cohortes](./01-sql-retail-analytics/queries/03_cohort_retention.sql) y [la limpieza de datos en Python](./02-python-etl-pipeline/02_etl_pipeline.py).
 
----
+Todos los ejemplos utilizan datos ficticios. El proyecto de Power BI incluye la maqueta, las medidas y el modelo documentado para reproducirlo en Power BI Desktop.
 
-## Stack técnico completo
-
-| Área | Herramientas |
-|---|---|
-| Lenguajes | SQL (MySQL, PostgreSQL), Python (Pandas, NumPy, Scikit-learn) |
-| Visualización | Power BI (DAX, Power Query), Matplotlib, Seaborn |
-| Procesos | ETL, EDA, KPIs, A/B Testing, Estadística Descriptiva e Inferencial |
-| Tooling | Git/GitHub, Jira, Excel Avanzado (Macros/VBA), Metodologías Ágiles |
-
----
-
-¿Buscas a alguien que combine rigor técnico con sensibilidad de negocio? **Hablemos.** [danieldavidcorrales@gmail.com](mailto:danieldavidcorrales@gmail.com)
+[Daniel Corrales](https://github.com/dcorrales-analyst) · [LinkedIn en español](https://www.linkedin.com/in/daniel-corrales-analyst/?locale=es-ES) · [LinkedIn in English](https://www.linkedin.com/in/daniel-corrales-analyst/?locale=en-US)
